@@ -1,3 +1,9 @@
+So there is a requirement in the given files where I given you the CD file and then an Excel file. Okay, so the Excel file contains the China JS Vitex mapping Excel, and then the KYC JS CD extract. You can see that. So here what I want to do is take a look on the workbook CD client data in the Excel sheet. The last 4 rows you will see 63, 64, 65, 66. I need to add these 4 fields: last name, tax res city, tax res ISO CTY, and tax res street. Okay, and I also given a condition for tax res city and tax res ISO CTY. I need to modify the script in the CD extract txt file to add these 4 columns, and then to make the changes to add this 4 fields to that query, SQL query. And first of all, analyze and tell me where are all the lines of the txt file or the SQL query I should make changes. Like, what are the changes I should make? Don't make any changes, just tell me where are the things needs changes. Okay,
+
+
+
+
+
 So just for another confirmation, just check from your side. Everything is correct on the Py addresses because like again I should deliver a proper. In my mind it's still going on. I should deliver a proper thing, proper end solution for this. The JSON file. So just check once again. Like is it all correct? And just go through your steps. Don't edit anything. Just go through and if anything needs a changes, just ask me. Like if it is very minute changes, you do it. If it is a major change, just ask me before doing it. And now just go revise the code and revise the solution you gave me. Is it all correct? Just verify once again. That's all. Like
 
 
