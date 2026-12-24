@@ -1,3 +1,17 @@
+
+Name Full Name Number Age
+SRINIVASAN E. Srinivasan 377905955628 53
+SANTHI Santhi seenuvasan 679221070594 48
+KISHORE S. Kishore 721520808742 23
+RATHA M. Ratha 503012371927 61
+
+
+
+
+
+
+
+
 So there is a requirement in the given files where I given you the CD file and then an Excel file. Okay, so the Excel file contains the China JS Vitex mapping Excel, and then the KYC JS CD extract. You can see that. So here what I want to do is take a look on the workbook CD client data in the Excel sheet. The last 4 rows you will see 63, 64, 65, 66. I need to add these 4 fields: last name, tax res city, tax res ISO CTY, and tax res street. Okay, and I also given a condition for tax res city and tax res ISO CTY. I need to modify the script in the CD extract txt file to add these 4 columns, and then to make the changes to add this 4 fields to that query, SQL query. And first of all, analyze and tell me where are all the lines of the txt file or the SQL query I should make changes. Like, what are the changes I should make? Don't make any changes, just tell me where are the things needs changes. Okay,
 
 
